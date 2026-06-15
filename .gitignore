@@ -1,0 +1,22 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# IntelliJ
+.idea/
+*.iml
+
+# Maven
+target/
+
+# Playwright
+node_modules/
+playwright-report/
+test-results/
+
+# Logs
+logs/
+
+# OS
+.DS_Store
+
+# Environment files
+.env
